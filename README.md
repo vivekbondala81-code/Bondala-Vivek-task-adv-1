@@ -1,1 +1,1 @@
-# Bondala-Vivek-task-adv-1
+Original synthetic overhead occupancy maps for nine scenarios. Run `python make_data.py` to recreate the initial grids and images. Faults and dynamic changes are generated during navigation. No real robot or drone data is included.
